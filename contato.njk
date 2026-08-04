@@ -1,0 +1,96 @@
+---
+layout: base.njk
+title: "Contato"
+description: "Peça um orçamento com a Sede Zero. Fale por WhatsApp, e-mail ou preencha o formulário — atendemos bares, restaurantes, consumidor final e eventos."
+permalink: /contato/index.html
+---
+<section class="section contact" style="padding-top:56px;">
+  <div class="container contact-grid">
+    <div>
+      <div class="eyebrow">Fale com a gente</div>
+      <h2 style="margin-top:14px;color:var(--ink);font-size:clamp(1.8rem,3.4vw,2.6rem);text-transform:uppercase;">Peça um orçamento</h2>
+      <p style="color:var(--gray);margin-top:14px;max-width:420px;">Atendemos bares e restaurantes, consumidor final e locação de chopeiras para eventos. Responda o formulário ou fale direto com a gente.</p>
+
+      <div class="contact-info" style="margin-top:32px;">
+        <div class="contact-card">
+          <div class="ico">📞</div>
+          <div>
+            <h4>Telefone / WhatsApp</h4>
+            <a href="https://wa.me/5512982615666" target="_blank">(12) 98261-5666</a>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="ico">✉️</div>
+          <div>
+            <h4>E-mail</h4>
+            <a href="mailto:sedezerocervejas@gmail.com">sedezerocervejas@gmail.com</a>
+            <div class="lead-types">
+              <span>B2B</span><span>B2C</span><span>Eventos</span>
+            </div>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="ico">📍</div>
+          <div>
+            <h4>Base de operação</h4>
+            <p>Caçapava, SP — atendimento a todo Vale do Paraíba e Litoral Norte</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <form class="lead-form" id="lead-form" action="https://formsubmit.co/sedezerocervejas@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="Novo contato pelo site Sede Zero">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="https://sedezero.com.br/obrigado/">
+
+      <div class="field">
+        <label>Tipo de contato</label>
+        <div class="radio-group">
+          <div class="radio-option">
+            <input type="radio" name="tipo_cliente" id="tipo-b2b" value="B2B - Bar, restaurante ou adega" checked>
+            <label for="tipo-b2b">Bar / Restaurante / Adega</label>
+          </div>
+          <div class="radio-option">
+            <input type="radio" name="tipo_cliente" id="tipo-b2c" value="B2C - Consumidor final">
+            <label for="tipo-b2c">Consumidor final</label>
+          </div>
+          <div class="radio-option">
+            <input type="radio" name="tipo_cliente" id="tipo-evento" value="Aluguel de chopeira para evento">
+            <label for="tipo-evento">Chopeira p/ evento</label>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="field">
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" name="nome" required placeholder="Seu nome">
+        </div>
+        <div class="field">
+          <label for="telefone">Telefone / WhatsApp</label>
+          <input type="tel" id="telefone" name="telefone" required placeholder="(12) 90000-0000">
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" required placeholder="voce@email.com">
+      </div>
+
+      <div class="field">
+        <label for="cidade">Cidade</label>
+        <input type="text" id="cidade" name="cidade" placeholder="Ex: Taubaté, Caraguatatuba...">
+      </div>
+
+      <div class="field">
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="mensagem" placeholder="Conte um pouco sobre o que você precisa"></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-gold form-submit">Enviar pedido de contato</button>
+      <p class="form-note">Ao enviar, você concorda em ser contatado pela Sede Zero por telefone, WhatsApp ou e-mail.</p>
+    </form>
+  </div>
+</section>

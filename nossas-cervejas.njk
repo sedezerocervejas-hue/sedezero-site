@@ -1,0 +1,49 @@
+---
+layout: base.njk
+title: "Nossas Cervejas"
+description: "Catálogo completo: 10 rótulos da Cervejaria Louvada em garrafa e barril, e os 7 chopps da linha própria SZ Craft Beer. Confira estilos, ABV, IBU e harmonização."
+permalink: /nossas-cervejas/index.html
+---
+<section class="section beers" style="padding-top:56px;">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Catálogo Louvada</div>
+      <h2>Nossas Cervejas</h2>
+      <p>10 rótulos da Cervejaria Louvada disponíveis para distribuição, do clássico Pilsen aos estilos autorais como APA com Bergamota e Sour com Amora e Framboesa.</p>
+    </div>
+
+    <div class="beer-filter" id="beer-filter">
+      <button class="active" data-filter="todas">Todas</button>
+      <button data-filter="claras">Claras &amp; Leves</button>
+      <button data-filter="lupuladas">Lupuladas</button>
+      <button data-filter="acidas">Ácidas &amp; Frutadas</button>
+      <button data-filter="trigo">Trigo</button>
+    </div>
+
+    <div class="beer-grid" id="beer-grid">
+      <!-- Cards inseridos via JS a partir de data em js/main.js -->
+    </div>
+
+    <div class="beers-note">
+      <span style="font-size:1.6rem;">🛢️</span>
+      <p><strong>Também vendemos em chopp:</strong> todos os rótulos Louvada acima estão disponíveis em barril de <strong>20L, 30L e 50L</strong>, além das garrafas. Confira também a nossa linha própria <strong>SZ Craft Beer</strong> logo abaixo.</p>
+    </div>
+
+    <div class="sz-header" style="margin-top:80px;">
+      <img src="/img/sz/sz_craft_beer_logo.png" alt="SZ Craft Beer" class="sz-logo">
+      <div class="section-head" style="margin-top:0;">
+        <div class="eyebrow">Marca própria · Chopp</div>
+        <h2>SZ Craft Beer</h2>
+        <p>Nossa linha própria de chopp artesanal, produzida em parceria com a Cervejaria Quinkas. Vendida exclusivamente em barril, nos tamanhos 30L e 50L.</p>
+      </div>
+    </div>
+
+    <div class="chopp-grid" id="chopp-grid">
+      <!-- Cards inseridos via JS a partir de data em js/main.js -->
+    </div>
+
+    <div style="margin-top:56px;text-align:center;">
+      <a href="/contato/" class="btn btn-green">Peça um orçamento</a>
+    </div>
+  </div>
+</section>
